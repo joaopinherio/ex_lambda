@@ -1,7 +1,4 @@
 import java.util.ArrayList;
-import java.util.List;
-import java.util.Map;
-import java.util.stream.Collectors;
 
 public class Aplicacao {
 
@@ -24,7 +21,7 @@ public class Aplicacao {
         // Desafio 1: Mostrar todos os dados dos produtos do estoque
         System.out.println("\n====================");
         System.out.println("1: Mostrar todos os dados dos produtos do estoque");
-
+        mostrarTdsProdutos();
 
         // Desafio 2: Mostrar todos codigos dos produtos do estoque
         System.out.println("\n====================");
@@ -106,7 +103,11 @@ public class Aplicacao {
         System.out.println("16: Criar um dicionario com listas (para PERECIVEL e NAO_PERECIVEL)");
         System.out.println("Depois mostra os produtos do dicionario por tipo");
 
+    }
 
+    // Desafio 1: Mostrar todos os dados dos produtos do estoque
+    public void mostrarTdsProdutos(){
+        estoque.forEach(n -> System.out.println(n.toString()));
     }
 
 }
