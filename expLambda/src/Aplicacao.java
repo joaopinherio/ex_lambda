@@ -125,4 +125,12 @@ public class Aplicacao {
         estoque.forEach(n -> System.out.println(n.getPreco()));
     }
 
+    // Desafio 5: Mostrar o somatorio de preco de todos os produtos do estoque
+    public void mostraSomatorioPrecos(){
+        //double somatorio = 0;
+        //double somatorio = ((double)estoque.forEach(n -> n += n.getPreco()));
+
+        //estoque.size()
+    }
+
 }
