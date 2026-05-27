@@ -31,12 +31,12 @@ public class Aplicacao {
         // Desafio 3: Mostrar todos nomes dos produtos do estoque
         System.out.println("\n====================");
         System.out.println("3: Mostrar todos nomes dos produtos do estoque");
-
+        mostraTdsNomesP();
 
         // Desafio 4: Mostrar todos precos dos produtos do estoque
         System.out.println("\n====================");
         System.out.println("4: Mostrar todos precos dos produtos do estoque");
-
+        
 
         // Desafio 5: Mostrar o somatorio de preco de todos os produtos do estoque
         System.out.println("\n====================");
@@ -115,4 +115,8 @@ public class Aplicacao {
         estoque.forEach(n -> System.out.println(n.getCodigo()));
     }
 
+    // Desafio 3: Mostrar todos nomes dos produtos do estoque
+    public void mostraTdsNomesP(){
+        estoque.forEach(n -> System.out.println(n.getNome()));
+    }
 }
